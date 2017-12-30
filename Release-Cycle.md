@@ -1,9 +1,9 @@
-1. create a branch `version-bump-v1.6.3`
-2. bump the version in `package.json`
-3. run `npm run version`
-4. open a PR and merge to `master`
+1. Create a branch `version-bump-v1.6.3`
+2. Bump the version in `package.json`
+3. Run `npm run version`
+4. Open a PR and merge to `master`
 5. Draft a release (Title: `v1.6.3`)
-6. put https://github.com/headsetapp/headset-electron/compare/v1.6.2...v1.6.3 in the description
+6. Put https://github.com/headsetapp/headset-electron/compare/v1.6.2...v1.6.3 in the description
 7. Wait until all the binaries are uploaded:
 ```
 39.3 MB Headset-1.6.3.dmg
