@@ -1,7 +1,5 @@
-1. Create a branch: `git checkout -b version-bump`
-2. Run `npm version (patch|minor|major) -m "Upgrade to %s"` This will automatically bump all versions (including root), create a tag, and commit everything.
-3. Submit a PR on `version-bump` branch, merge and delete `version-bump` branch
-4. Push the tag: `git push origin <tagname>`
-5. Wait until binaries are uploaded to the automatically created (by Travis and Appveyor) draft, the draft will have the tagname as the title. This, by default, will never be automatically published. 
-6. Draft the release with extra info, put `https://github.com/headsetapp/headset-electron/compare/OLD_TAG...NEW_TAG` in the escription
-7. Publish 🎉
+1. From `master` branch, run `npm version (patch|minor|major) -m "Upgrade to %s"` This will automatically bump all versions (including root), create a tag, and commit everything.
+2. Push the tag: `git push origin <tagname>`
+3. Wait until binaries are uploaded to the automatically created (by Travis and Appveyor) draft, the draft will have the tag name as the title. This, by default, will never be automatically published. 
+4. Draft the release with extra info, put `https://github.com/headsetapp/headset-electron/compare/OLD_TAG...NEW_TAG` in the escription
+5. Publish 🎉
