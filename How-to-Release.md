@@ -3,5 +3,5 @@
 3. Submit a PR on `version-bump` branch, merge and delete `version-bump` branch
 4. Push the tag: `git push origin`
 5. Wait until binaries are uploaded to the automatically created (by Travis and Appveyor) draft, the draft will have the tagname as the title. This, by default, will never be automatically published.
-6. Draft the release with extra info, put https://github.com/headsetapp/headset-electron/compare/OLD_TAG...NEW_TAG in the escription
+6. Draft the release with extra info, put https://github.com/headsetapp/headset-electron/compare/OLD_TAG...NEW_TAG in the description
 7. Publish 🎉
