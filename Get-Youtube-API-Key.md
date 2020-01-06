@@ -1,4 +1,4 @@
-Due to changes in the calculation and limits of the Youtube API, Headset is no longer able to provide a single API Key to all of its users. As a result, each user will have to have their own API keys. This is a one-time, straight forward process which will allow you to continue using Headset without interruptions.
+Due to changes in the calculation and limits of the Youtube API combined with the significant growth Headset experienced in the last year, we are no longer able to provide a single API Key to all of our users. As a result, each user will have to provide their own API keys. This is a one-time, straight forward process which will allow you to continue using Headset without interruptions.
 
 If you have any trouble with this guide. please email us at hello@headsetapp.co
 
