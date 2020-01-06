@@ -39,7 +39,7 @@ d. Click on **CREATE CREDENTIALS** and then **API Key**
 
 e. Copy the generated API key and paste into the app and click *SAVE*
 ![](https://i.imgur.com/3nZDLdn.png)
-[Enlarge](https://i.imgur.com/dKJtQ0n.png)
+[Enlarge](https://i.imgur.com/3nZDLdn.png)
 
 That's it! You can now enjoy headset without any interruptions 🎉
 
