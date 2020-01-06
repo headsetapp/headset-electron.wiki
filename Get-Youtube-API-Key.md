@@ -9,7 +9,9 @@ If you have any trouble with this guide. please email us at hello@headsetapp.co
 ## Step 2/3: Create a project
 
 - In the console, click on **Select a Project** and then **Start a New Project**
+<a href="https://i.imgur.com/6DEWlMh.png">
 ![](https://i.imgur.com/6DEWlMh.png)
+</a>
 
 - Click **CREATE**
 
