@@ -38,9 +38,13 @@ d. Click on **CREATE CREDENTIALS** and then **API Key**
 [Enlarge](https://i.imgur.com/iGjiLu4.png)
 
 e. Copy the generated API key and paste into the app and click *SAVE*
-![](https://i.imgur.com/dKJtQ0n.png)
+![](https://i.imgur.com/3nZDLdn.png)
 [Enlarge](https://i.imgur.com/dKJtQ0n.png)
 
-🎉 That's it. You can now enjoy headset without any interruptions
+That's it! You can now enjoy headset without any interruptions 🎉
+
+**WARNING: DO NOT SHARE THE API KEY WITH ANYONE.
+HEADSET WILL USE THE KEY ONLY TO COMMUNICATE WITH YOUTUBE API**
+
 
 If you have any trouble with this guide. please email us at hello@headsetapp.co
