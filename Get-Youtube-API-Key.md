@@ -34,8 +34,8 @@ c. Click on **ENABLE**
 [Enlarge](https://i.imgur.com/LH1Pf7t.png)
 
 d. Click on ** Credentials** on the sidebar menu, click on **CREATE CREDENTIALS** and then **API Key**
-![](https://i.imgur.com/iGjiLu4.png)
-[Enlarge](https://i.imgur.com/iGjiLu4.png)
+![](https://i.imgur.com/jL6eiHb.png)
+[Enlarge](https://i.imgur.com/jL6eiHb.png)
 
 e. Copy the generated API key and paste into the app and click *SAVE*
 ![](https://i.imgur.com/3nZDLdn.png)
