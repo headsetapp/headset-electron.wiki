@@ -43,7 +43,11 @@ e. Copy the generated API key and paste into the app and click *SAVE*
 
 That's it! You can now close the Google console and enjoy headset without any interruptions 🎉
 
-Disclaimer:
+### Troubleshoot:
+if you get an "Invalid Key" error with a newly created key, please wait about 5 minutes and try again.
+
+
+### Disclaimer:
 #### DO NOT SHARE THE API KEY WITH ANYONE.
 #### The key is saved on your computer and only used when communicating with Youtube. If you use Headset on more than one computer, you will have to repeat this step.
 
