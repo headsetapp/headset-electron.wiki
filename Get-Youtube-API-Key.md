@@ -43,8 +43,8 @@ e. Copy the generated API key and paste into the app and click *SAVE*
 
 That's it! You can now close the Google console and enjoy headset without any interruptions 🎉
 
-**WARNING: DO NOT SHARE THE API KEY WITH ANYONE.
-HEADSET WILL USE THE KEY ONLY TO COMMUNICATE WITH YOUTUBE API**
-
+Disclaimer:
+#### DO NOT SHARE THE API KEY WITH ANYONE.
+#### The key is saved on your computer and only used when communicating with Youtube. If you use Headset on more than one computer, you will have to repeat this step.
 
 If you have any trouble with this guide. please email us at hello@headsetapp.co
