@@ -33,7 +33,7 @@ c. Click on **ENABLE**
 ![](https://i.imgur.com/LH1Pf7t.png)
 [Enlarge](https://i.imgur.com/LH1Pf7t.png)
 
-d. Click on **CREATE CREDENTIALS** and then **API Key**
+d. Click on ** Credentials** on the sidebar menu, click on **CREATE CREDENTIALS** and then **API Key**
 ![](https://i.imgur.com/iGjiLu4.png)
 [Enlarge](https://i.imgur.com/iGjiLu4.png)
 
