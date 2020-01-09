@@ -45,7 +45,7 @@ That's it! You can now close the Google console and enjoy headset without any in
 
 ### Troubleshoot:
 if you get an "Invalid Key" error with a newly created key, please wait about 5 minutes and try again.
-
+In addition, make sure that the API is generated from a _new project_. if you are using an existing Google Cloud project, the key will not work. please see https://github.com/headsetapp/headset-electron/issues/279) for more information.
 
 ### Disclaimer:
 #### DO NOT SHARE THE API KEY WITH ANYONE.
