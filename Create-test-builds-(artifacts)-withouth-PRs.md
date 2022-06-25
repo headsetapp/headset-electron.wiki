@@ -1,0 +1,1 @@
+The branch `artifacts` now automatically triggers a GitHub Actions that will create artifacts for each OS. These artifacts can be easily downloaded and shared. They are available for 90 days.
